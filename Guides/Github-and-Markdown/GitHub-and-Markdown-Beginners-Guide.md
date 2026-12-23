@@ -1,6 +1,6 @@
 🐍 GitHub & Markdown: A Beginner’s Technical Documentation Guide
 
-A practical guide to organising GitHub repositories, creating files and writing clean Markdown documentation.
+A practical guide to organising GitHub repositories, creating files and writing clean Markdown documentation. I recommend you switch to raw to get the source code which formatted the guide, and is the one being explained.
 
 
 ## 1. 📁 Understanding GitHub Repository Structure
