@@ -3,7 +3,7 @@
 A practical guide to organising GitHub repositories, creating files and writing clean Markdown documentation.
 
 
-1. 📁 Understanding GitHub Repository Structure
+## 1. 📁 Understanding GitHub Repository Structure
 
 A repository is essentially a project folder. It contains files and directories that organise your work.
 
@@ -26,7 +26,7 @@ my-repository/
     └── Course-Review.md
 ```
 
-Creating a folder using GitHub in your browser
+## Creating a folder using GitHub in your browser
 
 1. Open your repository.
 2. Select Add file.
@@ -44,7 +44,7 @@ Important: GitHub does not store empty folders. A folder is created when you add
 
 ⸻
 
-2. 📄 Creating and Naming Files
+## 2. 📄 Creating and Naming Files
 
 File extensions tell your computer what type of file it is.
 
@@ -58,7 +58,7 @@ Extension	Purpose
 .json	Structured data
 .csv	Tabular data
 
-Naming conventions
+#### Naming conventions
 
 Use descriptive names that communicate the file’s purpose.
 
@@ -78,7 +78,7 @@ For multi-word filenames, hyphens make names easier to read.
 
 ⸻
 
-3. ✏️ Editing Files on GitHub
+## 3. ✏️ Editing Files on GitHub
 
 To edit an existing file:
 
@@ -94,11 +94,11 @@ Tip: Preview your Markdown before committing. This helps you catch formatting er
 
 ⸻
 
-4. 💜 Markdown Fundamentals
+## 4. 💜 Markdown Fundamentals
 
 Markdown is a lightweight markup language used to format text. It allows you to create structured documentation without needing HTML.
 
-4.1 Headings
+### 4.1 Headings
 
 Use the # symbol to create headings.
 
@@ -111,7 +111,7 @@ Markdown syntax:
 
 The number of hash symbols determines the heading level.
 
-4.2 Text formatting
+### 4.2 Text formatting
 
 Formatting	Markdown syntax	Result
 Bold	**text**	text
@@ -120,7 +120,7 @@ Bold and italic	***text***	text
 Strikethrough	~~text~~	text
 Inline code	`code`	code
 
-4.3 Lists
+### 4.3 Lists
 
 Unordered lists use hyphens, asterisks or plus signs.
 
@@ -144,7 +144,7 @@ Nested lists organise information underneath a parent item.
   - HTML
   - CSS
 
-4.4 Tables
+### 4.4 Tables
 
 Tables organise information into rows and columns.
 
@@ -166,7 +166,7 @@ Understanding the syntax:
 
 The table should not be placed inside a Python code block. Use a normal Markdown code block only when you want to display the syntax itself.
 
-4.5 Links
+### 4.5 Links
 
 Use Markdown links to direct readers to another webpage or resource.
 
@@ -176,7 +176,7 @@ You can also link to another file in your repository:
 
 [View the Python project](./main.py)
 
-4.6 Images
+### 4.6 Images
 
 Use the following syntax to display an image:
 
@@ -184,13 +184,13 @@ Use the following syntax to display an image:
 
 The text inside the square brackets is alternative text. It describes the image and improves accessibility.
 
-4.7 Blockquotes
+### 4.7 Blockquotes
 
 Use > to create a blockquote.
 
 > Documentation is an important part of software development.
 
-4.8 Horizontal rules
+### 4.8 Horizontal rules
 
 Use three hyphens to create a horizontal divider.
 
@@ -198,7 +198,7 @@ Use three hyphens to create a horizontal divider.
 
 This is useful for separating major sections of a document.
 
-4.9 Checklists
+### 4.9 Checklists
 
 Markdown supports task lists.
 
@@ -210,13 +210,13 @@ Markdown supports task lists.
 
 ⸻
 
-5. 🐍 Code Blocks and Syntax Highlighting
+## 5. 🐍 Code Blocks and Syntax Highlighting
 
 Code blocks allow you to display code without Markdown interpreting it as ordinary text.
 
 They are created using three backticks before and after the code.
 
-5.1 Python code blocks
+### 5.1 Python code blocks
 
 Add python immediately after the opening backticks to enable Python syntax highlighting.
 
@@ -232,7 +232,7 @@ Rendered result:
 name = "Python"
 print(name)
 
-5.2 Plain-text output
+### 5.2 Plain-text output
 
 Use text when displaying terminal output or other plain-text results.
 
@@ -246,7 +246,7 @@ Rendered result:
 
 Hello, Python!
 
-5.3 Other programming languages
+### 5.3 Other programming languages
 
 You can specify different languages to enable their respective syntax highlighting.
 
@@ -265,7 +265,7 @@ Remember: The language identifier goes immediately after the opening three backt
 
 ⸻
 
-6. 🎨 Creating a Consistent Documentation Style
+## 6. 🎨 Creating a Consistent Documentation Style
 
 Good documentation should be easy to navigate, visually organised and readable.
 
